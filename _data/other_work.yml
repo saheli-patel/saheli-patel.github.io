@@ -1,0 +1,31 @@
+# Shorter projects listed under the research on the Projects page.
+
+- title: Arterial wall mechanics
+  field: Biomechanics
+  where: Tubaldi Lab, University of Maryland, 2020–2021
+  text: Modeled arterial walls in Abaqus to study fluid-structure interaction, and fabricated soft silicone vessels to validate the predictions.
+
+- title: Abrasive disc performance
+  field: Manufacturing
+  where: Stanley Black & Decker, 2021
+  text: Ran a design of experiments on flap disc parameters to improve the productivity of angle grinders.
+
+- title: Pipeline and riser design tools
+  field: Energy
+  where: ExxonMobil, 2020
+  text: Developed and evaluated Excel and MATLAB tools that verify in-house design calculations.
+
+- title: Additively manufactured structure
+  field: Aerospace
+  where: Boeing, 2020
+  text: Designed a load-bearing fluid transport structure in CATIA, then refined it with finite element analysis to reduce stress in critical regions.
+
+- title: Safety barrier for an unmanned vessel
+  field: Marine systems
+  where: Textron Systems, 2019
+  text: Designed a safety barrier for the Common Unmanned Surface Vessel and analyzed its performance against the requirements.
+
+- title: Community solar power
+  field: Engineers Without Borders
+  where: University of Maryland, 2017–2021
+  text: Helped design photovoltaic systems for communities in Sierra Leone and Ghana, and traveled with the team to install them.

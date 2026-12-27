@@ -1,149 +1,153 @@
+# CV content, last updated December 2026
+
+- title: Summary
+  type: text
+  contents: "Mechanical engineer working in life sciences. Ph.D. research combined experiments and reduced-order modeling to study soft structures that interact with fluids, including granular jamming actuators, valveless pumps and materials for flow control. Engineering internships in aerospace, energy, defense and manufacturing."
+
+- title: Current Work
+  type: time_table
+  contents:
+    - title: Life Sciences
+      year: Present
+
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D. Mechanical Engineering and Applied Mechanics
-      institution: University of Pennsylvania, GPA 3.59/4.0, Expected Graduation May 2026
-      year: 2021 - 2026
-    - title: M.S. Mechanical Engineering and Applied Mechanics
-      institution: University of Pennsylvania, GPA 3.6/4.0
-      year: 2023 - 2024
-    - title: B.S. Mechanical Engineering
-      institution: University of Maryland – College Park, GPA 3.91/4.0
-      year: 2017 - 2021
+    - title: "Ph.D., Mechanical Engineering & Applied Mechanics — GPA 3.59/4.0"
+      institution: "University of Pennsylvania, Philadelphia, PA"
+      year: "2021 – 2026"
+      description:
+        - "Dissertation: “Experimentally Validated Reduced-order Modeling for the Control of Flow in Compliant Structures.” Advisor: Jordan R. Raney."
+    - title: "M.S., Mechanical Engineering & Applied Mechanics — GPA 3.6/4.0"
+      institution: "University of Pennsylvania, Philadelphia, PA"
+      year: "2024"
+    - title: "B.S., Mechanical Engineering — GPA 3.91/4.0, Cum Laude with Honors"
+      institution: "University of Maryland, College Park, MD"
+      year: "2021"
 
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Fluid-Structure Interactions and Metamaterials.
-      items:
-        - Valveless pumping mechanisms for medical applications.
-        - Leveraging metamaterials for passive unsteady flow control.
-        - Granular jamming structures for adaptive medical devices.
-    - title: Biomechanics and Soft Robotics.
-      items:
-        - Cardiovascular arterial wall modeling and testing.
-        - Pneumatic soft robots and stimuli-responsive valves.
-        - Adaptive medical devices requiring tunable rigidity.
-
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
-    - title: PhD Student, Graduate Research Assistant
-      institution: University of Pennsylvania
-      year: 2021 - Present
+    - title: "Ph.D. Graduate Research Assistant (PI: Jordan R. Raney)"
+      institution: "University of Pennsylvania — Architected Materials Laboratory, Philadelphia, PA"
+      year: "Aug. 2021 – 2026"
       description:
-        - Developed numerical models and performed experiments for valveless pumping mechanisms in Fontan circulation augmentation.
-        - Designed and fabricated peristaltic conduit devices for medical applications, ensuring biocompatibility and energy efficiency.
-        - Explored metamaterials for passive flow control in air vehicles, enhancing energy efficiency and flight performance.
-        - Characterized granular jamming structures for adaptive medical devices and soft robotics.
-    - title: Undergraduate Research Assistant
-      institution: Tubaldi Lab, University of Maryland – College Park
-      year: 2020 - 2021
+        - "Valveless pumping: developed a numerical model of the nonlinear fluid dynamics and ran guided experiments on resonance-driven flow amplification."
+        - "Fontan circulation: designed peristaltic conduit devices with input from physicians at Children’s Hospital of Philadelphia, and built an in vitro mock circulation setup to test them."
+        - "Flow control: designed and fabricated passive vortex generators and a decambering airfoil mechanism that deploy when flow begins to separate."
+        - "Granular jamming: developed an elastic-plastic beam-bending model of jammed structures, validated with three-point bending tests, and a design guideline for devices with tunable stiffness."
+    - title: "Undergraduate Research Assistant (PI: Eleonora Tubaldi)"
+      institution: "University of Maryland — Tubaldi Lab, College Park, MD"
+      year: "Jun. 2020 – May 2021"
       description:
-        - Modeled cardiovascular arterial wall structures to study biomechanical properties using Abaqus.
-        - Fabricated soft material structures and validated theoretical predictions through mechanical testing.
-    - title: Mechanical Engineering Intern
-      institution: Stanley Black & Decker, Towson, MD
-      year: 2021
-      description:
-        - Conducted design of experiments (DOE) to optimize flap disc design parameters for increased tool productivity.
-        - Performed in-lab testing and data analysis to improve angle grinder performance.
-    - title: Pipelines and Risers Engineering Intern
-      institution: ExxonMobil, Houston, TX
-      year: 2020
-      description:
-        - Developed desktop engineering tools using Excel and MATLAB for design calculation verification.
-        - Presented project findings during team meetings with milestone presentations.
-    - title: Structural Engineering Intern
-      institution: Boeing, Everett, WA
-      year: 2020
-      description:
-        - Designed and tested load-bearing fluid transport structures using CATIA and Abaqus FEM analysis.
-        - Iterated designs to reduce stress in critical areas and prevent failure under loading.
-    - title: Mechanical Engineering Intern
-      institution: Textron Systems, Hunt Valley, MD
-      year: 2019
-      description:
-        - Designed and modeled safety barriers for unmanned surface vessels using NX 10.0.
-        - Drafted engineering drawings for parts and assemblies used in prototype manufacturing.
-
-- title: Skills
-  type: list
-  contents:
-    - <u>Wet Lab:</u> Additive manufacturing (FDM, SLA, DIW), silicone molding, Instron testing, high-speed cameras.
-    - <u>Modeling and Analysis:</u> Siemens NX, Abaqus, Ansys APDL, CATIA V5, SolidWorks, Autodesk Inventor.
-    - <u>Programming:</u> Arduino, C++, MATLAB, Python, R.
-    - <u>Miscellaneous:</u> Microsoft Office Suite, Teamcenter, circuit design, machine learning.
-    - <u>Machining:</u> Mill, lathe, band saw, belt sander, grinder, drill press.
-
-- title: Talks and Poster Presentations
-  type: list
-  contents:
-    - <b>2025 Society of Engineering Science (SES) Annual Technical Meeting</b> - Controlling Mechanical Waves with Metamaterials (Expected abstract).
-    - <b>Gordon Research Conference 2023</b> - Optimizing the Synergy Between Architecture, Non-Equilibrium Processes, and Materials (Attendee).
-    - <b>IEEE International Conference on Robotics and Automation 2022</b> - Volunteer and attendee.
-
-- title: Teaching Experience
-  type: time_table
-  contents:
-    - year: 2023
-      items:
-        - Statics and Strength of Materials - University of Pennsylvania.
-    - year: 2023
-      items:
-        - Thermodynamics I - University of Pennsylvania.
-    - year: 2022
-      items:
-        - Statics and Strength of Materials - University of Pennsylvania.
-    - year: 2021
-      items:
-        - Machine Design - University of Maryland.
-    - year: 2020
-      items:
-        - Dynamics - University of Maryland.
-
-- title: Volunteer Service
-  type: list
-  contents:
-    - President, Mechanical Engineering Graduate Organization, University of Pennsylvania (2022 - 2023).
-    - Team Member, Engineers Without Borders, University of Maryland (2017 - 2021).
-    - Aeroshell Team Member, UMD Loop, University of Maryland (2019 - 2020).
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2024
-      items:
-        - Outstanding Service Award (University of Pennsylvania).
-    - year: 2023
-      items:
-        - GAPSA Individual Conference Travel Grant (University of Pennsylvania).
-    - year: 2021
-      items:
-        - Lisa P. Yu Fellowship (University of Pennsylvania).
-    - year: 2021
-      items:
-        - Graduated Cum Laude with Honors (University of Maryland).
-    - year: 2019
-      items:
-        - Lockheed Martin STEM Scholar (University of Maryland).
-    - year: 2019
-      items:
-        - Board of Visitors Endowed Scholarship (University of Maryland).
+        - "Modeled arterial walls in Abaqus to study their biomechanics and fluid-structure interactions."
+        - "Fabricated soft vascular structures by silicone molding and tested them to validate theoretical predictions."
 
 - title: Publications
   type: list
   contents:
-    - He Q, Yin R, Hua Y, Shu H, Zhu X, Haque AT, Ferracin S, Patel S, Jiao W, Raney JR. “Modular Stimuli‐Responsive Valves for Pneumatic Soft Robots”. Advanced Intelligent Systems. 2024:2400659.
-    - (Submitted) Unger G, Patel S, Kozyak B, Raney J, Sung C, “Liebau Pumping Enables Valveless Swimmer Robot”. International Symposium of Experimental Robotics.
-    - (In preparation) Patel S, Unger G, Kozyak B, Sung C, Raney J, “Valveless pumping as a mechanism for Fontan circulation augmentation”.
+    - 'Patel, S., Purohit, P. K., Raney, J. R. Elastic–plastic modeling and experimental characterization of granular jamming actuators. <em>Advanced Engineering Materials</em>, 2026, e71287. <a href="https://doi.org/10.1002/adem.71287">doi:10.1002/adem.71287</a>'
+    - 'Jin, D., Ferracin, S., Tournat, V., Patel, S., Purohit, P. K., Raney, J. R. Transition waves in a beam coupled to a foundation of symmetric bistable elements. <em>Physical Review Applied</em> 25, 014064, 2026. <a href="https://doi.org/10.1103/lysc-phz4">doi:10.1103/lysc-phz4</a>'
+    - 'Bathgate, M. D., Ansell, P. J., Ferracin, S., Jin, D., Patel, S., Raney, J. R. Airfoil decambering for gust load alleviation using a bi-stable hinge. <em>AIAA SciTech 2026 Forum</em>, 1503, 2026. <a href="https://doi.org/10.2514/6.2026-1503">doi:10.2514/6.2026-1503</a>'
+    - 'Unger, G., Patel, S., Raney, J. R., Kozyak, B. W., Sung, C. R. Liebau pumping enables valveless soft swimmer robot. <em>International Symposium on Experimental Robotics (ISER)</em>, 2025. <a href="https://repository.upenn.edu/handle/20.500.14332/61830">Paper</a>'
+    - 'He, Q., Yin, R., Hua, Y., Shu, H., Zhu, X., Haque, A. B. M. T., Ferracin, S., Patel, S., Jiao, W., Raney, J. R. Modular stimuli-responsive valves for pneumatic soft robots. <em>Advanced Intelligent Systems</em> 7(6), 2400659, 2025. <a href="https://doi.org/10.1002/aisy.202400659">doi:10.1002/aisy.202400659</a>'
+
+- title: Talks and Conference Abstracts
+  type: list
+  contents:
+    - "Patel, S., Unger, G., Beardell, L., Wu, W., Kozyak, B., Sung, C., Raney, J. R. Bio-inspired valveless pumping for Fontan circulation: Experimental and modeling insights. Biomedical Engineering Society (BMES) Annual Meeting, Oct. 2025."
+    - "Aziz, N. J., Patel, S., Ferracin, S., Jin, D. G., Raney, J. R., Saxton-Fox, T. Separation mitigation over a modified Boeing speed bump using multi-stable metamaterial. 78th Annual Meeting of the APS Division of Fluid Dynamics, 2025."
+
+- title: Industry Experience
+  type: time_table
+  contents:
+    - title: "Mechanical Engineering Intern"
+      institution: "Stanley Black & Decker, Towson, MD"
+      year: "Jun. 2021 – Aug. 2021"
+      description:
+        - "Ran a design of experiments on flap disc parameters for angle grinders, tested them on a custom jig and analyzed the data to improve productivity."
+    - title: "Pipelines and Risers Engineering Intern"
+      institution: "ExxonMobil, Houston, TX"
+      year: "Aug. 2020 – Dec. 2020"
+      description:
+        - "Developed and evaluated Excel and MATLAB tools for verifying in-house design calculations."
+    - title: "Structural Engineering Intern"
+      institution: "Boeing, Everett, WA"
+      year: "May 2020 – Aug. 2020"
+      description:
+        - "Designed a load-bearing fluid transport structure in CATIA for additive manufacturing, as part of work on rapid prototyping processes."
+        - "Revised the design after Abaqus analysis to reduce stress in critical areas."
+    - title: "Mechanical Engineering Intern"
+      institution: "Textron Systems, Hunt Valley, MD"
+      year: "Jun. 2019 – Aug. 2019"
+      description:
+        - "Designed a safety barrier for the Common Unmanned Surface Vessel in NX and analyzed whether it met requirements."
+        - "Drafted engineering drawings for parts and assemblies made by the prototype lab."
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: "Statics and Strength of Materials"
+      institution: "Teaching Assistant, University of Pennsylvania"
+      year: "Aug. 2023 – Jan. 2024"
+    - title: "Thermodynamics I"
+      institution: "Teaching Assistant, University of Pennsylvania"
+      year: "Jan. 2023 – May 2023"
+    - title: "Statics and Strength of Materials"
+      institution: "Teaching Assistant, University of Pennsylvania"
+      year: "Aug. 2022 – Dec. 2022"
+    - title: "Machine Design"
+      institution: "Teaching Assistant, University of Maryland"
+      year: "Jan. 2021 – May 2021"
+    - title: "Dynamics"
+      institution: "Teaching Assistant, University of Maryland"
+      year: "Jan. 2020 – May 2020"
+
+- title: Leadership
+  type: time_table
+  contents:
+    - title: "President"
+      institution: "Mechanical Engineering Graduate Association, University of Pennsylvania"
+      year: "Oct. 2022 – Nov. 2023"
+      description:
+        - "Represented graduate students in changes to qualifying-exam procedures."
+        - "Organized 13 events for more than 100 members, plus professional development seminars and mock qualifying exams."
+    - title: "Project Lead and Team Member"
+      institution: "Engineers Without Borders, University of Maryland"
+      year: "Dec. 2017 – May 2021"
+      description:
+        - "Worked with students, faculty and mentors to design solar power systems in Sierra Leone and Ghana, and traveled to install them."
+    - title: "Aeroshell Team Member"
+      institution: "UMD Loop, University of Maryland"
+      year: "Mar. 2019 – Dec. 2020"
+      description:
+        - "Researched carbon fiber layup methods, and studied the feasibility of a tunnel boring machine with a team of six."
+
+- title: Skills
+  type: list
+  contents:
+    - "<strong>Modeling and Analysis:</strong> Abaqus, Ansys APDL, Ansys Workbench, Siemens NX, CATIA V5, SolidWorks, Autodesk Inventor, Creo Parametric."
+    - "<strong>Programming:</strong> Python, MATLAB, R, C++, Arduino, machine learning."
+    - "<strong>Experimental:</strong> Instron mechanical testing, high-speed cameras, microscopy, digital image correlation, casting and molding."
+    - "<strong>Additive Manufacturing:</strong> Direct ink writing (including custom inks), FDM/FFF, SLA."
+    - "<strong>Machining:</strong> Mill, lathe, band saw, belt sander, grinder, drill press."
+
+- title: Honors and Awards
+  type: list
+  contents:
+    - "Outstanding Service Award, University of Pennsylvania — May 2024"
+    - "GAPSA Individual Conference Travel Grant, University of Pennsylvania — Feb. 2023"
+    - "Lisa P. Yu Fellowship, University of Pennsylvania — 2021–2022"
+    - "Cum Laude with Honors, University of Maryland — May 2021"
+    - "Lockheed Martin STEM Scholar, University of Maryland — 2019–2021"
+    - "Board of Visitors Endowed Scholarship, University of Maryland — 2019–2021"
+
+- title: Service
+  type: list
+  contents:
+    - "Volunteer, IEEE International Conference on Robotics and Automation — 2022"
 
 - title: Languages
   type: list
   contents:
-    - English (Fluent), Hindi (Fluent).
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Reading, mentoring, traveling, staying active, and exploring new technologies.
+    - English and Hindi (fluent)

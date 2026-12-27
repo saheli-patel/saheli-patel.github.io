@@ -1,0 +1,135 @@
+---
+layout: default
+---
+{% comment %} All text on this page lives in _data/mentoring/. {% endcomment %}
+{% assign t = site.data.mentoring %}
+{% capture mailto %}mailto:{{ site.data.socials.email | encode_email }}{% endcapture %}
+
+<div class="tutoring">
+  <section class="tut-hero">
+    <div class="tut-hero-text">
+      <p class="tut-eyebrow">Saheli Patel, Ph.D.</p>
+      <h1>Tutoring and mentoring</h1>
+      <p class="tut-lead">
+        I mentor students of any grade on passion projects, and teach math, physics and engineering. I have worked with many elementary and middle
+        school students, as well as college engineers.
+      </p>
+      <div class="tut-actions">
+        <a class="tut-btn" href="{{ t.contact.booking_url }}">{{ t.contact.booking_label }}</a>
+        {% if site.data.socials.email -%}
+          <a class="tut-btn tut-btn-quiet" href="{{ mailto }}">Email me</a>
+        {%- endif %}
+      </div>
+      <ul class="tut-facts">
+        <li>Ph.D. in Mechanical Engineering, University of Pennsylvania</li>
+        <li>Experience with students from elementary school to college</li>
+        <li>Five semesters as a teaching assistant, at Penn and the University of Maryland</li>
+        <li>Internships at Boeing, ExxonMobil, Stanley Black &amp; Decker and Textron Systems</li>
+        <li>All sessions are online</li>
+      </ul>
+    </div>
+    <div class="tut-hero-photo">
+      {% include figure.liquid loading="eager" path="assets/img/prof_pic_saheli.png" sizes="(min-width: 768px) 280px, 160px" alt="Saheli Patel" %}
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Research and projects</h2>
+    <p class="tut-intro">The student does the work. I help them pick a problem of the right size, learn the methods and see what needs fixing.</p>
+    <div class="tut-grid">
+      {% for s in t.services %}
+        <div class="tut-card">
+          <i class="fa-solid {{ s.icon }}" aria-hidden="true"></i>
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.text }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="subjects">
+    <h2>Math, physics and engineering</h2>
+    <p class="tut-intro">
+      A formula is easier to remember once the idea behind it makes sense. With younger students I begin with something they can see or build. With
+      older students I begin with the diagram, and the equations follow.
+    </p>
+    <div class="tut-accordion">
+      {% for s in t.subjects %}
+        <details
+          {% if forloop.first %}
+            open
+          {% endif %}
+        >
+          <summary>{{ s.title }}</summary>
+          <ul>
+            {% for item in s.items %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+    <ol class="tut-steps">
+      <li>
+        <h3>First session</h3>
+        <p>Bring a problem set, a draft or a rough idea, and we start on it.</p>
+      </li>
+      <li>
+        <h3>Plan</h3>
+        <p>We agree on the goal and how often to meet.</p>
+      </li>
+      <li>
+        <h3>Regular sessions</h3>
+        <p>We work live on your own project or coursework.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="teaching">
+    <h2>Background</h2>
+    <ul class="tut-background">
+      <li>
+        Ph.D. in Mechanical Engineering, University of Pennsylvania.
+        <a href="https://www.me.upenn.edu/saheli-patel-defends-dissertation-on-modeling-and-controlling-flow-in-compliant-structures/"
+          >Penn’s story on my research</a
+        >
+      </li>
+      <li>
+        First-author research in Advanced Engineering Materials, and co-author on four other papers. <a href="{{ '/cv/' | relative_url }}">Full CV</a>
+      </li>
+      <li>Mentored many elementary and middle school students</li>
+      <li>Teaching assistant for statics, thermodynamics, dynamics and machine design</li>
+      <li>Helped shape a statics course at Penn and mentored another teaching assistant</li>
+      <li>President of Penn’s Mechanical Engineering Graduate Association, 2022–2023</li>
+      <li>Outstanding Service Award, University of Pennsylvania, 2024</li>
+      <li>Now working in life sciences</li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
+    <div class="tut-accordion">
+      {% for f in t.faq %}
+        <details>
+          <summary>{{ f.q }}</summary>
+          <p>{{ f.a }}</p>
+        </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="tut-closing">
+    <h2>Book a session</h2>
+    <p>Pick a time and add a short note about what you are working on.</p>
+    <div class="tut-actions">
+      <a class="tut-btn" href="{{ t.contact.booking_url }}">{{ t.contact.booking_label }}</a>
+      {% if site.data.socials.email -%}
+        <a class="tut-btn tut-btn-quiet" href="{{ mailto }}">Email me</a>
+      {%- endif %}
+    </div>
+  </section>
+</div>

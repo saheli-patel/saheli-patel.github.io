@@ -1,0 +1,26 @@
+# Subjects and tools, shown as expandable lists.
+
+- title: Elementary and middle school
+  items:
+    - Math
+    - Science, and early physics ideas
+    - Passion projects
+
+- title: High school
+  items:
+    - Math, from algebra to calculus
+    - Physics
+    - Research and engineering projects
+
+- title: College engineering
+  items:
+    - Statics and strength of materials
+    - Dynamics
+    - Thermodynamics
+    - Machine design
+
+- title: Software
+  items:
+    - "Design: SolidWorks, CATIA, Siemens NX, Autodesk Inventor, Creo"
+    - "Simulation: Abaqus, Ansys"
+    - "Programming: Python, MATLAB, Arduino"

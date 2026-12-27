@@ -1,0 +1,3 @@
+# Booking button on the mentoring page. The email button appears once an email is set in _data/socials.yml.
+booking_url: https://calendar.app.google/jdFPixQcZc65sh9R7
+booking_label: Book a session

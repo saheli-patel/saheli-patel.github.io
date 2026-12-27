@@ -1,0 +1,25 @@
+# "Research and projects" cards. Icons are Font Awesome names.
+
+- title: Passion projects
+  icon: fa-lightbulb
+  text: For any grade. We start with something the student already cares about, and shape it into a project they can finish and be proud to show.
+
+- title: Research projects
+  icon: fa-flask
+  text: A project gets easier once the question is specific. We narrow it down, plan the experiment or model, and work out what the results mean.
+
+- title: Design and prototypes
+  icon: fa-compass-drafting
+  text: A good design starts with its requirements. Students write those down, build a first version by 3D printing or by hand, then test it and decide what to change.
+
+- title: Modeling and data
+  icon: fa-chart-line
+  text: A simple model that explains an experiment is worth more than a complicated one that does not. Students compare the two in Python or MATLAB.
+
+- title: Papers and presentations
+  icon: fa-file-lines
+  text: Readers want the main result early. We work on the order of the story, clear figures and answers to likely questions.
+
+- title: Internships and graduate school
+  icon: fa-route
+  text: I have done both. We work on where to apply, how to describe your projects clearly and how to prepare for interviews.
